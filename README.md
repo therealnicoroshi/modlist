@@ -237,11 +237,11 @@ Set PC head tracking in MO2 left pane under Dialog to your preferred voice type 
 
 ***
 
-## ❗IMPORTANT NOTE ❗The modlist now comes with Theo's Pipeline which brings DLSS Upscaling, Frame generation, and Neural Rendering *Turned ON by Default for nVidia 5xxx Graphics* 
+### ❗IMPORTANT NOTE ❗The modlist now comes with Theo's Pipeline which brings DLSS Upscaling, Frame generation, and Neural Rendering *Turned ON by Default for nVidia 5xxx Graphics* 
 
 *** 
 
-### You might have to adjust settings in game if your Card differs. Access this using the Scroll Lock button in game.
+### You might have to adjust settings in game if your Card differs. Access this using the `Scroll Lock` button in game.
 
 *** 
 
