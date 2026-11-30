@@ -593,12 +593,11 @@ Panjano has a good video on how to set this up
 ***
 
    ### Note:
-   Enb Frame Gen and/or Open Shaders Frame Gen is part of the mod list by default. This will double whatever frame rate your system can produce. This should be smooth enough for most systems that meet the required minimum specs however we all want more :) so..
-
-   #### ❗If you wish to use PureDarks latest AIO upscaler and ANY [ENB] option you will need to disable [ENB] DLAA, [ENB] Reflex and [ENB] FrameGen in MO2 or it will crash the game on start ❗
-   #### ❗If using PureDarks Upscaler and ANY [CS] option you should disable FrameGen, Reflex, and neural rendering in the [CS] config window ❗
    
-   Here are some things I recommend if your framerate is still suffering after applying the Performance setting in Texture Downscaler and following the notes on 'Basic system set up' above.
+The list comes with Theo's Render Pipeline which will allow you to upscale, Have frame generation, and Neural Rendering by default. 
+This should be enough to gain a playable framerate. 
+   
+   Here are some things I recommend if your framerate is still suffering after applying the Performance setting in Texture Downscaler. tweaking Theo's Render Pipeline, and following the notes on 'Basic system set up' above.
 
   1. Run BethINI (included tool) and choose a lower preset setting like Medium. The default is High. Be sure to NOT use Ambient Occlusion, Screen Space Reflections, and turn Tree LOD Distance to '0'. These effects are being handled by Reshade, ENB, and DynDOLOD. Remember DO NOT DOUBLE UP ON EFFECTS! It will cost twice the frame cost with no change in visuals!
    
@@ -618,8 +617,6 @@ Panjano has a good video on how to set this up
    It has also been reported to play on a graphics card that only has 8GB of VRAM.  I have tested this at 1080p and performance setting in Texture Downscaler and can confirm around 8 GB of Vram used.
 
    We do have a topic in the Discord for people to discuss what they have done to get it to run on hardware below the recommended minimum.
-
-   If you have a NASA computer and want there is a Global Illumination Reshade preset on the Discord that I personally use for your enjoyment. It will eat 15-20 FPS so make sure you have that to spare or are using something like Puredark's AIO upscaling and frame gen to make up the difference.
 
 ***
 
