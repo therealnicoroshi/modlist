@@ -57,7 +57,8 @@
 This is the mod list I personally play. 
 I would describe it as a power fantasy list with an EnaiRim base, and
 many options for how to play. Included are tools to customize almost every aspect of play without leaving the game.
-3 different ENB presets, and 2 different community shaders choices in MO2 using Root Builder.
+6 different ENB presets, and 2 different community shaders choices in MO2 using Root Builder.
+This list now includes `Theo's Render pipeline - DLSS - Framegen - Neural Rendering` turned on by default.
 Lots of new world spaces to discover and explore. New creatures, dungeons, followers, dialog, quest lines, and much more.
 So if you're looking for a visually stunning Skyrim experience that will push the graphical 
 limits of what Skyrim can be I invite you to take a trip through
