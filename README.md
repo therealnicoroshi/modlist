@@ -2,16 +2,16 @@
 ![](https://github.com/therealnicoroshi/modlist/blob/ccf153e6485bce07a0768e6f7a5d100e9716a82f/NewCoverArtNE.jpg)
 
 
-## Version 3.1.3 by Nicoroshi
+## Version 3.1.4 by Nicoroshi
 
 #### Requires game version 1.7.104.0, and Creation Kit version 1.7.99.0 from steam
-#### Safe to update from version 3.1.1 or later 
+#### Major changes! Requires New game! 
 
 <table stlyle="border: none;">
 <tr>
 <td><a href="https://www.nexusmods.com/skyrimspecialedition/mods/109901">Nexus Page</a></td>
 <td><a href="https://github.com/wabbajack-tools/wabbajack/releases">Download Wabbajack</a></td>	
-<td><a href="https://loadorderlibrary.com/lists/the-nico-experience-48">Load Order Library</a></td>
+<td><a href="https://loadorderlibrary.com/lists/the-nico-experience-49">Load Order Library</a></td>
 <td><a href="https://discord.gg/kHehbzuFZ4"><img alt="Discord" src="https://cdn.logojoy.com/wp-content/uploads/20210422095037/discord-mascot.png" width="64px" ></a></td>
 </tr>
 </table>
@@ -236,6 +236,14 @@ Set PC head tracking in MO2 left pane under Dialog to your preferred voice type 
 (Note): The Dragon born voice over can be set to match with game running in the MCM Menu.
 
 ***
+
+## ❗IMPORTANT NOTE ❗The modlist now comes with Theo's Pipeline which brings DLSS Upscaling, Frame generation, and Neural Rendering *Turned ON by Default for nVidia 5xxx Graphics* 
+
+*** 
+
+### You might have to adjust settings in game if your Card differs. Access this using the Scroll Lock button in game.
+
+*** 
 
 ## Widescreen Support
 
@@ -463,12 +471,8 @@ Backspace = Immersive Equipment displays to change equipment location/behaviors 
 
 Home = Community shaders
 
+Scroll Lock = Theo's Render Pipeline for DLSS
 
-###  ❗ *DLAA or FSR 3.1 Settings in ENB* ❗
-
-Open ENB menu in game using Caps Lock + Enter. 
-
-In the left pane under Anti-Alaising choose either DLAA or FSR 3.1
 
 ## The Default Key Mapping you see when pressing F11 is what I personally use AND MAY NOT BE TO YOUR LIKING. 
 
