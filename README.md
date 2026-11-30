@@ -241,7 +241,7 @@ Set PC head tracking in MO2 left pane under Dialog to your preferred voice type 
 
 *** 
 
-### You might have to adjust settings in game if your Card differs. Access this using the `Scroll Lock` button in game.
+You might have to adjust settings in game if your Card differs. Access this using the `Scroll Lock` button in game.
 
 *** 
 
