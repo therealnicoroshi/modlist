@@ -307,6 +307,10 @@ You might have to adjust settings in game if your Card differs. Access this usin
  
  #### Choose which Community Shaders AIO you would like to use and Enable ALL files in the [CS] Common Files section. Uncheck ALL [ENB] Options
 
+ ### ⚠️ There will be conflicts between Community Shaders Upscaling, DLSS, and Neural Rendering with Theo's Render Pipeline ⚠️
+
+ #### Recommend disabling those features in Community Shaders and using the ones in Theo's Render Pipeline.
+
  ***
  
  ### For ENB >>
