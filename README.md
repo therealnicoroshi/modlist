@@ -309,7 +309,7 @@ You might have to adjust settings in game if your Card differs. Access this usin
 
  ***
  
- ### For ENB 
+ ### For ENB >>
 
  #### Choose which ENB Preset you would like to use and Enable ALL files in the [ENB] Common Files Section. Uncheck ALL [CS] Options
 
