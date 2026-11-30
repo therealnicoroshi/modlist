@@ -299,13 +299,13 @@ You might have to adjust settings in game if your Card differs. Access this usin
  
  *** 
  
- #### There are 6 ENB options and 2 Community Shader Options available  ⚠️Choose ONLY ONE⚠️
+ #### There are 6 ENB Options and 2 Community Shader Options available  ⚠️Choose ONLY ONE⚠️
 
  ***
 
  ### For Community Shaders >>
  
- #### Choose which Community shaders AIO you would like to use and Enable ALL files in the [CS] Common Files section. Uncheck ALL [ENB] Options
+ #### Choose which Community Shaders AIO you would like to use and Enable ALL files in the [CS] Common Files section. Uncheck ALL [ENB] Options
 
  ***
  
