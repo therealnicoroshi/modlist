@@ -1,5 +1,66 @@
 ## Version History:
 
+# 3_1_4
+
+### *MAJOR CHANGES THAT REQUIRE A NEW GAME*
+
+#### *Add-In:*
+
+Marvellite - Rapiers (Main)
+
+Marvellite - Rapiers - Creation Club
+
+Delphine Skyhaven Bugfix MQ203
+
+Cinematic Conversation Camera
+
+SUEMR SSE with Bijin AIO 2019 Support
+
+SUEMR v3.0 Simple Vampire Fixes SSE
+
+High Poly Vanilla Hair
+
+Vanilla Hair Remake smp
+
+Vanilla hair remake SMP - NPCs
+
+Closed Mouths for Orcs
+
+Nordic Faces - Immersive Characters Overhaul
+
+Ashe Outfit Invisibility Test Fix
+
+Theo's Render pipeline - DLSS - Framegen - Neural Rendering
+
+Forgotten Dungeons
+
+Ryn's Karthspire
+
+Ground Fog
+
+#### *Remove:*
+
+Remove Morning Fogs
+
+Remove HDT-SMP Force Fields
+
+Remove alternate conversation camera
+
+Remove Dynamic Collision Adjustment
+
+#### *Update:*
+
+SmoothCam
+
+Recompile DynDOLOD
+
+Recompile TexGen
+
+#### *Repair:*
+
+Repair purple snow in Giant's Grove
+
+
 # 3_1_3
 
 #### *Add-In:*
