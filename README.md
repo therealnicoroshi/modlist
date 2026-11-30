@@ -295,7 +295,7 @@ You might have to adjust settings in game if your Card differs. Access this usin
 
  *** 
  
- ### NOTE: `By default the list is set up for using Rudy's ENB preset with Theo's Render Pipline for DLSS, Upscaling and Neural Rendering`
+ ### NOTE: `By default the list is set up for using Rudy's ENB preset with Theo's Render Pipeline for DLSS, Upscaling and Neural Rendering`
  
  *** 
  
