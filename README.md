@@ -36,6 +36,9 @@
   - [Problems with Installation](README.md#problems-with-installation)
 - [Post Installation](README.md#post-installation)
   - [Widescreen Support](README.md#widescreen-support)
+  - [Controller Support](README.md#Controller-files)
+  - [Set Texture Downscaler](Texture-Downscaler)
+  - [Choose ENB or Community Shaders](Choose-between-ENB-or-Community-Shaders) 
   - [First Start Up](README.md#first-start-up)
   - [Updating](README.md#updating)
 - [Included Tools](README.md#included-tools)
@@ -288,29 +291,39 @@ You might have to adjust settings in game if your Card differs. Access this usin
 
  ***
 
- ## Choose between ENB or Open Shaders 
+ ## Choose between ENB or Community Shaders
 
  *** 
  
- #### For Open Shaders Ensure ALL files in the Blue [ENB] section and Light Blue and White [ENB] Common files Sections are disabled. 
-
- #### Choose which Community shaders AIO you would like to use in the Blue [CS] section and Enable ALL files in the Light blue [CS] Common Files section.
-
-#### For ENB Ensure ALL files in the Blue [CS] section and Light Blue [CS] Common files Section are disabled.
-
-#### Choose which ENB Preset you would like to use in the Blue [ENB] section and Enable ALL files in the Light Blue and white [ENB] Common Files Section.
-
- ### Delete Any ShaderCache or enbcache folder in the Overwrite folder of MO2 when switching between ENB and CS.
-
- #### ⚠️ IMPORTANT NOTE: If using Open shaders and wanting to use dlss Neural Rendering you will need to source the DLSSNR.dll from the internet (search RenoDX DLSS) and manually place it in the MO2/mods/Open Shaders/Shaders/Upscaling/Streamline folder before it will work ⚠️
+ ### NOTE: `By default the list is set up for using Rudy's ENB preset with Theo's Render Pipline for DLSS, Upscaling and Neural Rendering`
  
- #### Run LOOT and sort the load order
+ *** 
  
- #### NOTE: The first run will take some time as the game will need to compile all the shaders for Community Shaders.
+ #### There are 6 ENB options and 2 Community Shader Options available  ⚠️Choose ONLY ONE⚠️
 
  ***
 
- ### When switching between [CS] and [ENB] you will have files that will be different and show up as missing when the game starts. This should not be a problem as they are SKSE.dll or only different meshes/textures Files so this warning can be ignored.
+ ### For Community Shaders >>
+ 
+ #### Choose which Community shaders AIO you would like to use and Enable ALL files in the [CS] Common Files section. Uncheck ALL [ENB] Options
+
+ ***
+ 
+ ### For ENB 
+
+ #### Choose which ENB Preset you would like to use and Enable ALL files in the [ENB] Common Files Section. Uncheck ALL [CS] Options
+
+ ***
+
+ ### NOTE: When switching between ENB and CS Delete Any ShaderCache or enbcache folder in the Overwrite folder of MO2 
+ 
+ #### Run LOOT and sort the load order
+ 
+ #### NOTE: The first run will take some time as the game will need to compile all the shaders for Community Shaders or ENB.
+
+ ***
+
+ ### NOTE: When switching between [CS] and [ENB] you will have files that will be different and show up as missing when the game starts. This should not be a problem as they are SKSE.dll or only different meshes/textures Files so this warning can be ignored.
  
  ***
  
