@@ -1,5 +1,58 @@
 ## Version History:
 
+# 3_1_5
+
+### *MAJOR CHANGES THAT REQUIRE A NEW GAME*
+
+#### *Add-In:*
+
+YAR - Yuril's Additional Resources - Parallax
+
+FYX - Windhelm Graveyard - Parallax
+
+All Gravestones 4k
+
+No Moss on Grave Slab 4k INSTALL AFTER MAIN
+
+Marvellite - Spears
+
+Marvellite - Spears - IED Back Patch
+
+Marvellite - Spears - AA Balance
+
+Sjolthryn
+
+#### *Update:*
+
+Update Theo's render pipeline standard
+
+Update Theo's render pipeline universal
+
+update GroundFog
+
+Update Open Shaders
+
+Update Bottled Shaders
+
+update fluid motion NPC
+
+Update fluid motion spiders
+
+update modern NPC pathing
+
+update responsive grounds
+
+#### *Remove:*
+
+Remove Heart of Magic 
+
+Remove Jormungandr Dragon
+
+#### *General clean up:*
+
+Re-write MCM Recorder JSON list of mods.
+
+
 # 3_1_4
 
 ### *MAJOR CHANGES THAT REQUIRE A NEW GAME*
