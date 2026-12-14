@@ -48,8 +48,6 @@ Remove Heart of Magic
 
 Remove Jormungandr Dragon
 
-Remove Creation Kit
-
 #### *General clean up:*
 
 Re-write MCM Recorder JSON list of mods.
