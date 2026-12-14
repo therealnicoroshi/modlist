@@ -200,6 +200,8 @@ It is possible that you may encounter an error with Wabbajack when installing. S
  
 [DINT999 BDOR Winter Mountain Guardian Spirit](https://drive.google.com/uc?id=1siyc644OSI0Lz8PlM9lo3Gxf_VxQLlN5&export=download)
 
+[CreationKit.ini Unzip and add this to your \Steam\steamapps\common\Skyrim Special Edition folder](https://www.nexusmods.com/api/files/7318625129878/download)
+
 ### *If the log mentions ANYTHING starting with 'cc'*
 
    - **Make sure you have downloaded all the Paid AE update content!**
