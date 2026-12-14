@@ -2,16 +2,17 @@
 ![](https://github.com/therealnicoroshi/modlist/blob/ccf153e6485bce07a0768e6f7a5d100e9716a82f/NewCoverArtNE.jpg)
 
 
-## Version 3.1.4 by Nicoroshi
+## Version 3.1.5 by Nicoroshi
+
+### Major changes! Requires New game! 
 
 #### Requires game version 1.7.104.0, and Creation Kit version 1.7.99.0 from steam
-#### Major changes! Requires New game! 
 
 <table stlyle="border: none;">
 <tr>
 <td><a href="https://www.nexusmods.com/skyrimspecialedition/mods/109901">Nexus Page</a></td>
 <td><a href="https://github.com/wabbajack-tools/wabbajack/releases">Download Wabbajack</a></td>	
-<td><a href="https://loadorderlibrary.com/lists/the-nico-experience-49">Load Order Library</a></td>
+<td><a href="https://loadorderlibrary.com/lists/the-nico-experience-50">Load Order Library</a></td>
 <td><a href="https://discord.gg/kHehbzuFZ4"><img alt="Discord" src="https://cdn.logojoy.com/wp-content/uploads/20210422095037/discord-mascot.png" width="64px" ></a></td>
 </tr>
 </table>
@@ -424,18 +425,6 @@ Leave shadows OFF in Strange Runes
 #### I suggest turning on saves at completion points (clear dungeon, level up, player get up, etc), and Changing the save button for quick saves to something unused while setting the SSS0 save button to the '; :' key where Vanilla quicksaves are mapped by default in this list (See F11 in game for Keymap).
 
 ### 🔷Doing this will ensure your manual saves from that button are using the SSSO mod safe save system to avoid corruption 🔷
-
-***
-
-## ❗You will need to set up and configure Heart of Magic ❗
-
-### When in game press 'F11' to bring up the key mapping menu. Find Heart of Magic, and use it's hotkey to open (should be F8 by default but might be marked as my suggested 'Y' key)
-
-- [Follow the instructions >>>here<<<](https://www.nexusmods.com/skyrimspecialedition/mods/171146)
-
-### I recommend doing the complex scan, and toggling on 'Spell Tomes Only' button.
-
-### Personally I used the easy profile in my game and set to auto learn the next spell in the tree but feel free to try different things or not use at all
 
 ***
 
