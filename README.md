@@ -527,6 +527,8 @@ Nemesis
 
 Bodyslide and Outfit Studio
 
+Creation Kit
+
 NifSkope
 
 ReSaver Plus Plus
