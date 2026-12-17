@@ -1,5 +1,42 @@
 ## Version History:
 
+# 3_1_6
+
+### *MAJOR CHANGES THAT REQUIRE A NEW GAME*
+
+#### *Add-In:*
+
+Hearthsettle - Settle Down Clutter
+
+Hearthcooking - Real Cooking
+
+Hearthbrew - Real Alchemy
+
+Hearthedging - Sharpen your weapons
+
+Hearthenchant
+
+Hearthforge - Forge your weapons
+
+Arctic - Frost Effects Redux - cubemap fix
+
+Open Pappyrus
+
+#### *Remove:*
+
+Remove Barn Owls
+
+Remove destructible skyrim
+
+Remove Recursion Monitor
+
+Remove Papyrus Tweaks
+
+#### *Replace:*
+
+engine fixes with AIO for 1.5.97 Version
+
+
 # 3_1_5
 
 ### *MAJOR CHANGES THAT REQUIRE A NEW GAME*
