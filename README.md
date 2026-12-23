@@ -2,17 +2,16 @@
 ![](https://github.com/therealnicoroshi/modlist/blob/ccf153e6485bce07a0768e6f7a5d100e9716a82f/NewCoverArtNE.jpg)
 
 
-## Version 3.1.6 by Nicoroshi
-
-### Major changes! Requires New game! 
+## Version 3.1.7 by Nicoroshi
 
 #### Requires game version 1.7.104.0, and Creation Kit version 1.7.99.0 from steam
+#### New Game required if updating from version 3_1_5 or earlier
 
 <table stlyle="border: none;">
 <tr>
 <td><a href="https://www.nexusmods.com/skyrimspecialedition/mods/109901">Nexus Page</a></td>
 <td><a href="https://github.com/wabbajack-tools/wabbajack/releases">Download Wabbajack</a></td>	
-<td><a href="https://loadorderlibrary.com/lists/the-nico-experience-51">Load Order Library</a></td>
+<td><a href="https://loadorderlibrary.com/lists/the-nico-experience-52">Load Order Library</a></td>
 <td><a href="https://discord.gg/kHehbzuFZ4"><img alt="Discord" src="https://cdn.logojoy.com/wp-content/uploads/20210422095037/discord-mascot.png" width="64px" ></a></td>
 </tr>
 </table>
@@ -58,14 +57,12 @@
 
 ***
 
-This is the mod list I personally play. 
-I would describe it as a power fantasy list with an EnaiRim base, and
-many options for how to play. Included are tools to customize almost every aspect of play without leaving the game.
-6 different ENB presets, and 2 different community shaders choices in MO2 using Root Builder.
-This list now includes [Theo's Render pipeline - DLSS - Framegen - Neural Rendering](https://www.nexusmods.com/skyrimspecialedition/mods/192113) turned on by default.
-Lots of new world spaces to discover and explore. New creatures, dungeons, followers, dialog, quest lines, and much more.
-So if you're looking for a visually stunning Skyrim experience that will push the graphical 
-limits of what Skyrim can be I invite you to take a trip through
+This is the mod list I personally play. I would describe it as a power fantasy list with an EnaiRim base, and many options for how to play.
+Included are tools to customize almost every aspect of play without leaving the game. 
+6 different ENB presets, and 2 different community shaders choices in MO2 using Root Builder. 
+DLSS 5 with Neural Rendering through Theo's Render Pipeline. Lots of new world spaces to discover and explore. 
+New creatures, dungeons, followers, dialog, quest lines, and much more. 
+So if you're looking for a visually stunning Skyrim experience that will push the graphical limits of what Skyrim can be I invite you to take a trip through 
 The Nico Experience 
 
 ***
@@ -534,6 +531,8 @@ NifSkope
 ReSaver Plus Plus
 
 DeadMesh
+
+Phostwood's QLP - Crash Log Analyzer Quick-Link Plugin for MO2
 
 ***
 
