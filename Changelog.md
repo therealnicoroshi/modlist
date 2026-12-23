@@ -1,5 +1,84 @@
 ## Version History:
 
+# 3_1_7
+
+#### *Repair:*
+
+Repair missing walls in Glenmoril coven
+
+#### *Remove:*
+
+Remove open papyrus
+
+#### *Add-In:*
+
+Recursion monitor
+
+Papyrus tweaks
+
+Hair Tones
+
+Mage Lines Expansion
+
+Mage Lines Expansion - SPID
+
+Interactive Foliage
+
+destructible Skyrim
+
+Follower Dialogue Expansion - Karliah
+
+Follower Dialogue Expansion - Valerica
+
+Follower Dialogue Expansion - Olfina Gray-Mane
+
+Follower Dialogue Expansion - Saadia
+
+Follower Dialogue Expansion - Eola
+
+Follower Dialogue Expansion - Faralda
+
+Follower Dialogue Expansion - Sapphire (FDE)
+
+Follower Dialogue Expansion - Illia
+
+FDE Illia Inigo patch
+
+Follower Dialogue Expansion - Faendal
+
+Follower Dialogue Expansion - Camilla Valerius
+
+Follower Dialogue Expansion - Uthgerd the Unbroken
+
+Follower Dialogue Expansion - Jenassa
+
+Follower Dialogue Expansion - Jenassa - Inigo Patch
+
+Follower Dialogue Expansion - Jenassa - Auri Patch
+
+Follower Dialogue Expansion - Lydia
+
+Follower Dialogue Expansion - Erik the Slayer
+
+Follower Dialogue Expansion - Mjoll the Lioness
+
+RDO - FDE Compatibility Patch
+
+Follower Dialogue Expansion - Aela the Huntress
+
+FDE Aela Patch - Khajiit Will Follow
+
+FDE Aela Patch - Inigo
+
+FDE Aela Patch - Auri
+
+#### *Update:*
+
+Update Theos Render Pipeline
+
+Update Open Shaders
+
+
 # 3_1_6
 
 ### *MAJOR CHANGES THAT REQUIRE A NEW GAME*
