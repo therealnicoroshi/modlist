@@ -25,24 +25,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/therealnicoroshi/modlist/main/Banner_NE.webP",
       "readme": "https://github.com/therealnicoroshi/modlist/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/The Nico Experience.wabbajack_336e3da5-1907-4696-b194-a3cdf207d4ee",
+      "download": "https://authored-files.wabbajack.org/The Nico Experience.wabbajack_fa3e9e90-a09c-4820-87f0-ee5aff767e79",
       "machineURL": "The_Nico_Experience",
       "discordURL": "https://discord.gg/kHehbzuFZ4",
       "websiteURL": "",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "dRrTV8ylz3c=",
-      "Size": 3320234324,
-      "NumberOfArchives": 2624,
-      "SizeOfArchives": 253671627569,
-      "NumberOfInstalledFiles": 663552,
-      "SizeOfInstalledFiles": 393142315156,
-      "TotalSize": 646813942725
+      "Hash": "V1szlngyfQ8=",
+      "Size": 3214540377,
+      "NumberOfArchives": 2621,
+      "SizeOfArchives": 253073460044,
+      "NumberOfInstalledFiles": 610326,
+      "SizeOfInstalledFiles": 391296904220,
+      "TotalSize": 644370364264
     },
-    "version": "3.1.6",
+    "version": "3.1.7",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-17T10:07:16.9836774Z",
+    "dateUpdated": "2026-12-24T00:43:13.2703361Z",
     "repositoryName": ""
   }
 ]
