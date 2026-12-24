@@ -1,5 +1,22 @@
 ## Version History:
 
+# 3_1_8
+
+#### *Remove:*
+
+Remove lots of ladders climbable ladder doors patch 
+
+Remove Climbable ladder doors 
+
+#### *Add-In:*
+
+EVG Animated Traversal Skyrim Integration Patch
+
+#### *Update:*
+
+Update: EVG Animated Traversal - Patch Collection
+
+
 # 3_1_7
 
 #### *Repair:*
